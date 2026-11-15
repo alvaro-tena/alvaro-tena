@@ -7,29 +7,17 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/%C3%A1lvaro-tena-garc%C3%ADa-14662a182">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAweiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn">
-  </a>
-  <a href="mailto:alvarotg2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo">
-  </a>
-  <a href="https://alvarotenagarcia.pages.dev">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Portfolio">
-  </a>
+  <a href="https://www.linkedin.com/in/%C3%A1lvaro-tena-garc%C3%ADa-14662a182"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAweiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
+  <a href="mailto:alvarotg2006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
+  <a href="https://alvarotenagarcia.pages.dev"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Portfolio"></a>
 </p>
 
 <p align="center"><b>Verificación de Seguridad de mi Portfolio</b></p>
 
 <p align="center">
-  <a href="https://securityheaders.com/?q=https%3A%2F%2Falvarotenagarcia.pages.dev%2F&followRedirects=on">
-    <img src="https://img.shields.io/badge/Security%20Headers-A%2B-2ea44f?style=flat-square" alt="Security Headers A+">
-  </a>
-  <a href="https://developer.mozilla.org/en-US/observatory/analyze?host=alvarotenagarcia.pages.dev">
-    <img src="https://img.shields.io/badge/Mozilla%20Observatory-A%2B%20%C2%B7%20135%2F100-2ea44f?style=flat-square&logo=mozilla&logoColor=white" alt="Mozilla Observatory A+">
-  </a>
-  <a href="https://alvarotenagarcia.pages.dev/.well-known/security.txt">
-    <img src="https://img.shields.io/badge/security.txt-RFC%209116-555555?style=flat-square" alt="security.txt">
-  </a>
+  <a href="https://securityheaders.com/?q=https%3A%2F%2Falvarotenagarcia.pages.dev%2F&followRedirects=on"><img src="https://img.shields.io/badge/Security%20Headers-A%2B-2ea44f?style=flat-square" alt="Security Headers A+"></a>
+  <a href="https://developer.mozilla.org/en-US/observatory/analyze?host=alvarotenagarcia.pages.dev"><img src="https://img.shields.io/badge/Mozilla%20Observatory-A%2B%20%C2%B7%20135%2F100-2ea44f?style=flat-square&logo=mozilla&logoColor=white" alt="Mozilla Observatory A+"></a>
+  <a href="https://alvarotenagarcia.pages.dev/.well-known/security.txt"><img src="https://img.shields.io/badge/security.txt-RFC%209116-555555?style=flat-square" alt="security.txt"></a>
 </p>
 
 ---
@@ -322,7 +310,7 @@ Herramienta de auditoría de seguridad web para pruebas autorizadas: a partir de
 </details>
 
 <details>
-<summary><b>Arquitectura OCR con extracción por IA y control antifraude</b></summary>
+<summary><b>Arquitectura OCR con extracción por IA y control antifraude (ASISA)</b></summary>
 <br>
 
 <p>
@@ -353,7 +341,7 @@ Arquitectura de extremo a extremo para reembolsos médicos que junta OCR multimo
 </details>
 
 <details>
-<summary><b>Copiloto para Data Manager</b></summary>
+<summary><b>Copiloto para Data Manager (El Corte Inglés)</b></summary>
 <br>
 
 <p>
