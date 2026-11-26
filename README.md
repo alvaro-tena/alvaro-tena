@@ -212,7 +212,7 @@ automáticas con Duplicati y apoyo en proyectos Arduino con sensores.
 ## Proyectos
 
 <details open>
-<summary><b>Tengara — Plataforma distribuida de ciberinteligencia (mi TFG)</b></summary>
+<summary><b>Tengara, plataforma distribuida de ciberinteligencia (mi TFG)</b></summary>
 <br>
 
 <p>
