@@ -12,7 +12,7 @@
   <a href="https://alvarotenagarcia.pages.dev"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Portfolio"></a>
 </p>
 
-<p align="center"><b>Verificación de Seguridad de mi Portfolio</b></p>
+<p align="center"><b>Verificación de seguridad de mi portfolio</b></p>
 
 <p align="center">
   <a href="https://securityheaders.com/?q=https%3A%2F%2Falvarotenagarcia.pages.dev%2F&followRedirects=on"><img src="https://img.shields.io/badge/Security%20Headers-A%2B-2ea44f?style=flat-square" alt="Security Headers A+"></a>
@@ -202,8 +202,8 @@ automáticas con Duplicati y apoyo en proyectos Arduino con sensores.
 
 ## Formación
 
-- **Desarrollo de Aplicaciones Web (DAW)** — IES Fidiana · **Matrícula de Honor** (2026)
-- **Sistemas Microinformáticos y Redes** — IES Jerez y Caballero · nota final 9,03
+- **Desarrollo de aplicaciones web (DAW)** — IES Fidiana · **Matrícula de honor** (2026)
+- **Sistemas microinformáticos y redes** — IES Jerez y Caballero · nota final 9,03
 - **ESO** — IES Jerez y Caballero · nota final 8,89
 - Inglés: comprensión B1–B2
 
@@ -244,7 +244,7 @@ que permite auditar la base de datos MySQL preguntando en lenguaje natural.
 </details>
 
 <details>
-<summary><b>Generador de Presupuestos con IA</b></summary>
+<summary><b>Generador de presupuestos con IA</b></summary>
 <br>
 
 <p>
@@ -262,7 +262,7 @@ Generador automático de presupuestos. El RFP se procesa y los embeddings quedan
 </details>
 
 <details>
-<summary><b>Proxy para Agentes de IA</b></summary>
+<summary><b>Proxy para agentes de IA</b></summary>
 <br>
 
 <p>
@@ -341,7 +341,7 @@ Arquitectura de extremo a extremo para reembolsos médicos que junta OCR multimo
 </details>
 
 <details>
-<summary><b>Copiloto para Data Manager (El Corte Inglés)</b></summary>
+<summary><b>Copiloto para data manager (El Corte Inglés)</b></summary>
 <br>
 
 <p>
@@ -363,7 +363,7 @@ Sistema de QA inteligente. Asistente dentro de VS Code para buscar, preparar y r
 </details>
 
 <details>
-<summary><b>Fixeo de Vulnerabilidades en Proyectos (BBVA)</b></summary>
+<summary><b>Fixeo de vulnerabilidades en proyectos (BBVA)</b></summary>
 <br>
 
 <p>
@@ -385,7 +385,7 @@ Proyecto para el BBVA. Resolución, ticket a ticket, de las vulnerabilidades de 
 </details>
 
 <details>
-<summary><b>Alvi, Mi Asistente Personal</b></summary>
+<summary><b>Alvi, mi asistente personal</b></summary>
 <br>
 
 <p>
@@ -411,7 +411,7 @@ Asistente de voz que corre en local y deja el entorno de trabajo listo. No escri
 </details>
 
 <details>
-<summary><b>Asistente de Voz para Pedidos</b></summary>
+<summary><b>Asistente de voz para pedidos</b></summary>
 <br>
 
 <p>
@@ -439,7 +439,7 @@ Un pequeño local necesitaba a dos personas solo para coger los pedidos y apunta
 </details>
 
 <details>
-<summary><b>Karphaty, Segundo cerebro para agentes de IA</b></summary>
+<summary><b>Karphaty, segundo cerebro para agentes de IA</b></summary>
 <br>
 
 <p>
@@ -463,7 +463,7 @@ Nació de un problema real en el canal digital de una aseguradora: los agentes d
 </details>
 
 <details>
-<summary><b>Análisis de Código con IA</b></summary>
+<summary><b>Análisis de código con IA</b></summary>
 <br>
 
 <p>
@@ -570,7 +570,7 @@ Informe: [Descargar PDF](https://alvarotenagarcia.pages.dev/recursos/documentos/
 </details>
 
 <details>
-<summary><b>Ingeniería Inversa con REA</b></summary>
+<summary><b>Ingeniería inversa con REA</b></summary>
 <br>
 
 <p>
@@ -691,7 +691,7 @@ Informe: [Descargar PDF](https://alvarotenagarcia.pages.dev/recursos/documentos/
 </details>
 
 <details>
-<summary><b>Mi Portfolio</b></summary>
+<summary><b>Mi portfolio</b></summary>
 <br>
 
 <p>
