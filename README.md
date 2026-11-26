@@ -411,6 +411,34 @@ Asistente de voz que corre en local y deja el entorno de trabajo listo. No escri
 </details>
 
 <details>
+<summary><b>Asistente de Voz para Pedidos</b></summary>
+<br>
+
+<p>
+  <a href="https://ai.google.dev/gemini-api/docs/live"><img src="https://img.shields.io/badge/Gemini_Live-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini Live"></a>
+  <a href="https://workers.cloudflare.com"><img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers"></a>
+  <a href="https://developers.cloudflare.com/durable-objects/"><img src="https://img.shields.io/badge/Durable_Objects-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Durable Objects"></a>
+  <a href="https://developers.cloudflare.com/d1/"><img src="https://img.shields.io/badge/D1-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="D1"></a>
+  <a href="https://developer.mozilla.org/docs/Web/API/WebSockets_API"><img src="https://img.shields.io/badge/WebSocket-4A5568?style=flat-square" alt="WebSocket"></a>
+  <a href="https://developer.mozilla.org/docs/Web/API/Web_Audio_API"><img src="https://img.shields.io/badge/Web_Audio-4A5568?style=flat-square" alt="Web Audio"></a>
+  <a href="https://www.cloudflare.com/application-services/products/turnstile/"><img src="https://img.shields.io/badge/Cloudflare_Turnstile-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Turnstile"></a>
+  <a href="https://core.telegram.org/bots"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"></a>
+  <a href="https://playwright.dev"><img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright"></a>
+</p>
+
+Un pequeño local necesitaba a dos personas solo para coger los pedidos y apuntarlos. Le hice un asistente de voz con IA que los toma solo y agiliza las ventas: el cliente escanea un QR, pulsa Llamar y pide hablando, como por teléfono.
+
+- **Conversación en tiempo real**: la IA avisa de que lo es, entiende y contesta al momento con Gemini Live (se le puede interrumpir) y repite el pedido para confirmarlo.
+- **La comanda llega sola**: en cuanto el cliente dice que sí, el pedido entra en el Telegram del local con su número del día, sin pedir nombre ni teléfono. Para cambiar el tiempo de espera, el local manda los minutos al mismo bot y la IA le dice a cada cliente cuándo estará listo su pedido.
+- **Los precios no los pone el modelo**: solo puede elegir productos de la carta; el servidor calcula el total y comprueba el horario y la hora de recogida.
+- **Todo en Cloudflare Workers**: un Durable Object por llamada hace de puente por WebSocket entre el móvil y Gemini, y D1 guarda los pedidos y las llamadas.
+- **Protegido como un servicio en producción**: Turnstile y un ticket firmado con HMAC frenan a los bots, las consultas van parametrizadas, la CSP es estricta y lo que dice el cliente nunca cambia las instrucciones de la IA.
+- **Sirve para cualquier local**: cada uno es un archivo con su carta, sus precios y su horario.
+
+</details>
+
+<details>
 <summary><b>Karphaty, Segundo cerebro para agentes de IA</b></summary>
 <br>
 
@@ -431,6 +459,30 @@ Nació de un problema real en el canal digital de una aseguradora: los agentes d
 - **Primero revisa, luego implementa**: el agente consulta el cerebro, mira en el grafo qué archivos afecta de verdad el cambio y enseña un informe; no toca nada hasta que alguien le dice que sí.
 - **Búsqueda híbrida**: mezcla palabras clave y vectores, con sinónimos en español, para encontrar lo que buscas aunque no uses el término exacto.
 - **Trazable y portable**: cada agente deja un log con las herramientas que ha usado de verdad, y funciona igual con Claude Code, Cursor o GitHub Copilot porque todos hablan el mismo contrato MCP, cubierto por 61 tests.
+
+</details>
+
+<details>
+<summary><b>Análisis de Código con IA</b></summary>
+<br>
+
+<p>
+  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://fastapi.tiangolo.com"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"></a>
+  <a href="https://docs.celeryq.dev"><img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery"></a>
+  <a href="https://redis.io"><img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis"></a>
+  <a href="https://angular.dev"><img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular"></a>
+  <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></a>
+  <a href="https://trivy.dev"><img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square" alt="Trivy"></a>
+  <a href="https://www.sonarsource.com/products/sonarqube/"><img src="https://img.shields.io/badge/SonarQube-126ED3?style=flat-square" alt="SonarQube"></a>
+  <a href="https://www.docker.com"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"></a>
+</p>
+
+Una plataforma que analiza el código de un proyecto, desde un repositorio git, un ZIP o una carpeta, y genera más de 40 informes: mapa funcional, arquitectura, seguridad, calidad, tests, operaciones, conocimiento del equipo (bus factor), flujo de git y cumplimiento legal.
+
+- **Hechos antes que IA**: para cada informe, unos scripts miden los hechos sin IA, un agente LLM recorre el código con herramientas y lo redacta, y la app comprueba cada cifra y cada ruta antes de darlo por bueno. Lo que no se puede medir sale como no medido, nunca como un cero.
+- **Seis bloques rehechos**: la radiografía ejecutiva, con cada dato trazado hasta su informe de origen; el mapa funcional, con escenarios Gherkin; la arquitectura, validada contra el código y con la salud de las dependencias según OSV, deps.dev, GitHub y Trivy; operaciones y tests; el mapa de conocimiento, y git y legal, donde el análisis de pip pasó de 51 a 16 minutos.
+- **Por debajo**: una API en FastAPI encola los análisis en Redis para un worker de Celery, y la web de pruebas en Angular tiene las vistas de cada bloque.
 
 </details>
 
@@ -655,9 +707,10 @@ Informe: [Descargar PDF](https://alvarotenagarcia.pages.dev/recursos/documentos/
 No es un portfolio al uso: la propia web es uno de mis proyectos y está protegida como un servicio en producción. Se puede ver en [alvarotenagarcia.pages.dev](https://alvarotenagarcia.pages.dev).
 
 - **Un PC que se desmonta**: un único PC en 3D construido por código con three.js, sin modelos descargados. Al hacer scroll se abre el cristal y las piezas salen una a una; los proyectos son los SSD M.2 de la placa, el stack son chips soldados en ella y las piezas se desintegran con un borde de luz. La calidad se ajusta sola para ir fluido en el móvil.
-- **Puerta anti-bots**: Cloudflare Turnstile comprueba que eres una persona antes de servir nada. Al pasarlo deja una cookie `HttpOnly` firmada con HMAC-SHA256 que dura 7 días; sin ella no se entrega ni una imagen.
-- **Cabeceras de seguridad A+**: CSP con un nonce distinto en cada petición, HSTS, `X-Frame-Options`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`, COOP y CORP. Nota A+ en [Security Headers](https://securityheaders.com/?q=https%3A%2F%2Falvarotenagarcia.pages.dev%2F&followRedirects=on) y en [Mozilla Observatory](https://developer.mozilla.org/en-US/observatory/analyze?host=alvarotenagarcia.pages.dev).
-- **Origen escondido**: el formulario y los archivos grandes viven en otro servidor que solo responde a Cloudflare con una cabecera secreta; si alguien entra directamente, acaba en el portfolio.
+- **Puerta anti-bots**: Cloudflare Turnstile comprueba que eres una persona antes de servir nada. Al pasarlo deja una cookie `HttpOnly` firmada con HMAC-SHA256 y ligada a tu navegador, que dura 7 días; sin ella no se entrega ni una imagen.
+- **Cabeceras de seguridad A+**: CSP con el hash SHA-256 de cada script y estilo en línea, sin `unsafe-inline`, HSTS, `X-Frame-Options`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`, COOP y CORP. Nota A+ en [Security Headers](https://securityheaders.com/?q=https%3A%2F%2Falvarotenagarcia.pages.dev%2F&followRedirects=on) y en [Mozilla Observatory](https://developer.mozilla.org/en-US/observatory/analyze?host=alvarotenagarcia.pages.dev).
+- **Todo en Cloudflare**: sin otro servidor detrás. El formulario valida todo en el servidor, tiene un campo trampa para bots y límite de envíos, y manda el correo por SMTP cifrado desde el propio edge.
+- **Preparada para picos de visitas**: el JS y el CSS salen de la caché de Cloudflare sin pasar por la función, las imágenes llevan una versión en su dirección para guardarse un año y, si se agotara la cuota diaria de la función, la portada enseña una página de error que pide disculpas.
 - **Divulgación responsable**: [security.txt](https://alvarotenagarcia.pages.dev/.well-known/security.txt) (RFC 9116), política de seguridad y Dependabot con avisos y correcciones automáticas; cero vulnerabilidades conocidas en las dependencias.
 
 </details>
